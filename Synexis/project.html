@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Coffee Project | Synexis Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+           <a href="index.html" class="logo">Synexis<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="index.html#portfolio">Back to Work</a></li> <li><a href="contact.html" class="btn-nav">Start Project</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="project-hero">
+        <div class="container">
+            <span class="tag">E-Commerce Website</span>
+            <h1>Urban Coffee Co.</h1>
+            <p>Helping a local roastery take their beans nationwide.</p>
+        </div>
+    </header>
+
+    <div class="container project-banner-wrapper">
+        <div class="project-banner placeholder-box">
+            <span>[High-Res Hero Image of Website on Laptop]</span>
+        </div>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="case-study-grid">
+                
+                <div class="case-content">
+                    <h3>The Challenge</h3>
+                    <p>Urban Coffee had a loyal local following, but their existing website was non-responsive and couldn't handle online orders. They needed a modern digital storefront that captured their brand's rustic aesthetic while providing a seamless checkout experience.</p>
+                    
+                    <h3>The Solution</h3>
+                    <p>We built a custom, mobile-first e-commerce platform. We focused heavily on visual storytelling, using high-quality imagery to showcase the roasting process.</p>
+                    <ul class="check-list">
+                        <li><i class="fas fa-check-circle"></i> Custom Shopping Cart Integration</li>
+                        <li><i class="fas fa-check-circle"></i> Subscription Coffee Logic</li>
+                        <li><i class="fas fa-check-circle"></i> SEO Optimization for "Artisan Coffee"</li>
+                    </ul>
+
+                    <h3>The Result</h3>
+                    <p>Within three months of launch, Urban Coffee saw a <strong>200% increase in online sales</strong> and a 40% reduction in cart abandonment rates.</p>
+                </div>
+
+                <aside class="case-sidebar">
+                    <div class="meta-box">
+                        <h4>Client</h4>
+                        <p>Urban Coffee Roasters</p>
+                    </div>
+                    <div class="meta-box">
+                        <h4>Timeline</h4>
+                        <p>4 Weeks (Design + Dev)</p>
+                    </div>
+                    <div class="meta-box">
+                        <h4>Services</h4>
+                        <p>Web Design, Development, SEO</p>
+                    </div>
+                    <div class="meta-box">
+                        <h4>Tech Stack</h4>
+                        <div class="tech-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Shopify API</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary full-width">Visit Live Site</a>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light section-padding">
+        <div class="container">
+            <h3 class="gallery-title">Visual Overview</h3>
+            <div class="gallery-grid">
+                <div class="gallery-item placeholder-box"><span>[Mobile Homepage View]</span></div>
+                <div class="gallery-item placeholder-box"><span>[Product Page Layout]</span></div>
+                <div class="gallery-item placeholder-box"><span>[Checkout Flow]</span></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="project-nav">
+        <div class="container nav-between">
+            <a href="#" class="prev-proj"><i class="fas fa-arrow-left"></i> Previous: Alpha Finance</a>
+            <a href="#" class="next-proj">Next: TechStart Inc <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Synexis<span>.</span></h3>
+                <p>Ready to build your success story?</p>
+            </div>
+            <div class="footer-contact">
+                <a href="index.html#contact" class="btn btn-accent">Get a Quote</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Synexis Web Design.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Reuse same script for navbar
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

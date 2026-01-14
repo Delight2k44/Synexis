@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Synexis</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <a href="index.html" class="logo-link">
+                <img src="logo.png" alt="Synexis Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="index.html#portfolio">Work</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="btn-nav">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="min-height: auto; padding: 100px 0 60px;">
+        <div class="container hero-content">
+            <h1>Let's Build Something <span class="highlight">Great.</span></h1>
+            <p>Ready to modernize your business? We offer free consultations and simple, jargon-free advice.</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-grid-layout">
+                
+                <div class="contact-info">
+                    
+                    <div class="contact-card highlight-card">
+                        <div class="icon-circle">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>Quick Chat</h3>
+                        <p>The fastest way to reach us. Response within 2 hours.</p>
+                        
+                        <a href="https://wa.me/27662063495?text=Hi%20Synexis,%20I%20would%20like%20to%20discuss%20a%20website." 
+                           class="btn btn-wa" target="_blank">
+                           Chat on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="icon-circle blue-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Us</h3>
+                        <p>Perfect for detailed project briefs or RFQs.</p>
+                        
+                        <a href="mailto:fidelisbelle21@gmail.com" class="btn-text">fidelisbelle21@gmail.com &rarr;</a>
+                    </div>
+
+                    <div class="trust-signals">
+                        <div class="signal">
+                            <i class="fas fa-check-circle accent"></i> <span>Free Consultation</span>
+                        </div>
+                        <div class="signal">
+                            <i class="fas fa-check-circle accent"></i> <span>No Obligation Quote</span>
+                        </div>
+                        <div class="signal">
+                            <i class="fas fa-check-circle accent"></i> <span>SA-Based Team</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Send a Message</h3>
+                    <p style="margin-bottom: 20px; color: #64748b;">We'll get back to you within 24 hours.</p>
+                    
+                    <form action="mailto:fidelisbelle21@gmail.com" method="post" enctype="text/plain" class="simple-form">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Business Name</label>
+                            <input type="text" name="business" placeholder="Your Company">
+                        </div>
+                        <div class="form-group">
+                            <label>How can we help?</label>
+                            <textarea name="message" rows="5" placeholder="I need a website for..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/27662063495?text=Hi%20Synexis,%20I%20have%20a%20question." class="float-wa" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Synexis<span>.</span></h3>
+                <p>Modern web solutions.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>fidelisbelle21@gmail.com</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Synexis Web Design. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

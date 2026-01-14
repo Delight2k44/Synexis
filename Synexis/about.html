@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Synexis</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+           <a href="index.html" class="logo">Synexis<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="index.html#process">How it Works</a></li>
+                <li><a href="index.html#portfolio">Work</a></li>
+                <li><a href="contact.html" class="btn-nav">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero hero-mini">
+        <div class="container hero-content">
+            <h1>More Than Just <span class="highlight">Code.</span></h1>
+            <p>We are the digital bridge between your local business and the modern web.</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-content">
+                    <h4 class="highlight">WHO WE ARE</h4>
+                    <h2>Digital craftsmen for the modern era.</h2>
+                    <p>Synexis was founded on a simple belief: <strong>Small businesses deserve enterprise-grade technology.</strong></p>
+                    <p>Too many local businesses rely on slow, clunky website builders or outdated templates. We change that. We are a team of developers and designers who build custom, high-performance websites from the ground up.</p>
+                    <p>We don't just "make websites." We build digital assets that speed up your operations, impress your customers, and drive revenue.</p>
+                </div>
+               <div class="split-image">
+                 <img src="team-coding.png" alt="Synexis Team Developing Code" class="about-img">
+               </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Core Values</h2>
+                <p>What you can expect when you partner with Synexis.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                    <h3>Speed Matters</h3>
+                    <p>In the digital world, slow is broken. We code for performance, ensuring your site loads instantly on any device.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-handshake"></i></div>
+                    <h3>Total Transparency</h3>
+                    <p>No hidden fees. No "tech jargon" meant to confuse you. We explain everything in plain English.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-code"></i></div>
+                    <h3>Quality Code</h3>
+                    <p>We take pride in what's under the hood. Clean, semantic, and secure code that is easy to scale as you grow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="text-align: center;">
+        <div class="container" style="max-width: 800px;">
+            <i class="fas fa-quote-left highlight" style="font-size: 2rem; margin-bottom: 20px;"></i>
+            <h3 style="margin-bottom: 20px;">"Our mission is to future proof your business. We handle the complex technology so you can focus on what you do best running your company."</h3>
+            <p class="text-muted">— <strong>Lead Developer</strong>, Fidelis</p>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Let's discuss your vision.</h2>
+            <p>Consultations are free. The advice is priceless.</p>
+            <a href="contact.html" class="btn btn-accent">Contact Us</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Synexis<span>.</span></h3>
+                <p>Modern web solutions for forward-thinking businesses.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>hello@synexis.com</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Synexis Web Design. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
